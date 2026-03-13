@@ -1,0 +1,2368 @@
+{
+    "Analysis": {
+        "Architecture": {
+            "child_order": [
+                "Architecture-CyclesView 1",
+                "Architecture-DeadCodeView 1"
+            ]
+        },
+        "Architecture-CyclesView 1": {
+            "_active": false,
+            "_copy_from": "Architecture-CyclesView"
+        },
+        "Architecture-DeadCodeView 1": {
+            "_active": false,
+            "_copy_from": "Architecture-DeadCodeView"
+        },
+        "ArchitectureProjectWide": {
+            "_active": false
+        },
+        "CWE-1043": {
+            "_active": false
+        },
+        "CWE-1055": {
+            "_active": false
+        },
+        "CWE-1056": {
+            "_active": false
+        },
+        "CWE-1064": {
+            "_active": false
+        },
+        "CWE-1069": {
+            "_active": false
+        },
+        "CWE-1071": {
+            "_active": false
+        },
+        "CWE-1074": {
+            "_active": false
+        },
+        "CWE-1075": {
+            "_active": false
+        },
+        "CWE-1077": {
+            "_active": false
+        },
+        "CWE-1079": {
+            "_active": false
+        },
+        "CWE-1080": {
+            "_active": false
+        },
+        "CWE-1082": {
+            "_active": false
+        },
+        "CWE-1086": {
+            "_active": false
+        },
+        "CWE-1087": {
+            "_active": false
+        },
+        "CWE-1119": {
+            "_active": false
+        },
+        "CWE-1121": {
+            "_active": false
+        },
+        "CWE-1124": {
+            "_active": false
+        },
+        "CWE-1126": {
+            "_active": false
+        },
+        "CWE-1127": {
+            "_active": false
+        },
+        "CWE-119": {
+            "_active": false
+        },
+        "CWE-120": {
+            "_active": false
+        },
+        "CWE-125": {
+            "_active": false
+        },
+        "CWE-131": {
+            "_active": false
+        },
+        "CWE-135": {
+            "_active": false
+        },
+        "CWE-190": {
+            "_active": false
+        },
+        "CWE-191": {
+            "_active": false
+        },
+        "CWE-192": {
+            "_active": false
+        },
+        "CWE-20": {
+            "_active": false
+        },
+        "CWE-22": {
+            "_active": false
+        },
+        "CWE-242": {
+            "_active": false
+        },
+        "CWE-243": {
+            "_active": false
+        },
+        "CWE-244": {
+            "_active": false
+        },
+        "CWE-248": {
+            "_active": false
+        },
+        "CWE-252": {
+            "_active": false
+        },
+        "CWE-253": {
+            "_active": false
+        },
+        "CWE-335": {
+            "_active": false
+        },
+        "CWE-336": {
+            "_active": false
+        },
+        "CWE-337": {
+            "_active": false
+        },
+        "CWE-338": {
+            "_active": false
+        },
+        "CWE-369": {
+            "_active": false
+        },
+        "CWE-378": {
+            "_active": false
+        },
+        "CWE-379": {
+            "_active": false
+        },
+        "CWE-396": {
+            "_active": false
+        },
+        "CWE-397": {
+            "_active": false
+        },
+        "CWE-401": {
+            "_active": false
+        },
+        "CWE-413": {
+            "_active": false
+        },
+        "CWE-416": {
+            "_active": false
+        },
+        "CWE-467": {
+            "_active": false
+        },
+        "CWE-468": {
+            "_active": false
+        },
+        "CWE-469": {
+            "_active": false
+        },
+        "CWE-476": {
+            "_active": false
+        },
+        "CWE-477": {
+            "_active": false
+        },
+        "CWE-478": {
+            "_active": false
+        },
+        "CWE-480": {
+            "_active": false
+        },
+        "CWE-481": {
+            "_active": false
+        },
+        "CWE-482": {
+            "_active": false
+        },
+        "CWE-483": {
+            "_active": false
+        },
+        "CWE-484": {
+            "_active": false
+        },
+        "CWE-489": {
+            "_active": false
+        },
+        "CWE-500": {
+            "_active": false
+        },
+        "CWE-547": {
+            "_active": false
+        },
+        "CWE-558": {
+            "_active": false
+        },
+        "CWE-561": {
+            "_active": false
+        },
+        "CWE-562": {
+            "_active": false
+        },
+        "CWE-563": {
+            "_active": false
+        },
+        "CWE-587": {
+            "_active": false
+        },
+        "CWE-588": {
+            "_active": false
+        },
+        "CWE-595": {
+            "_active": false
+        },
+        "CWE-617": {
+            "_active": false
+        },
+        "CWE-674": {
+            "_active": false
+        },
+        "CWE-676": {
+            "_active": false
+        },
+        "CWE-683": {
+            "_active": false
+        },
+        "CWE-685": {
+            "_active": false
+        },
+        "CWE-686": {
+            "_active": false
+        },
+        "CWE-763": {
+            "_active": false
+        },
+        "CWE-766": {
+            "_active": false
+        },
+        "CWE-767": {
+            "_active": false
+        },
+        "CWE-772": {
+            "_active": false
+        },
+        "CWE-775": {
+            "_active": false
+        },
+        "CWE-78": {
+            "_active": false
+        },
+        "CWE-783": {
+            "_active": false
+        },
+        "CWE-787": {
+            "_active": false
+        },
+        "CWE-798": {
+            "_active": false
+        },
+        "CWE-806": {
+            "_active": false
+        },
+        "CWE-824": {
+            "_active": false
+        },
+        "CWE-825": {
+            "_active": false
+        },
+        "CWE-828": {
+            "_active": false
+        },
+        "CWE-831": {
+            "_active": false
+        },
+        "CWE-839": {
+            "_active": false
+        },
+        "CWE-89": {
+            "_active": false
+        },
+        "CWE-910": {
+            "_active": false
+        },
+        "CertC++-ARR30": {
+            "_active": false
+        },
+        "CertC++-ARR37": {
+            "_active": false
+        },
+        "CertC++-ARR38": {
+            "_active": false
+        },
+        "CertC++-ARR39": {
+            "_active": false
+        },
+        "CertC++-CON33": {
+            "_active": false
+        },
+        "CertC++-CON37": {
+            "_active": false
+        },
+        "CertC++-CON40": {
+            "_active": false
+        },
+        "CertC++-CON41": {
+            "_active": false
+        },
+        "CertC++-CON43": {
+            "_active": false
+        },
+        "CertC++-CON50": {
+            "_active": false
+        },
+        "CertC++-CON51": {
+            "_active": false
+        },
+        "CertC++-CON52": {
+            "_active": false
+        },
+        "CertC++-CON53": {
+            "_active": false
+        },
+        "CertC++-CON54": {
+            "_active": false
+        },
+        "CertC++-CON55": {
+            "_active": false
+        },
+        "CertC++-CON56": {
+            "_active": false
+        },
+        "CertC++-CTR51": {
+            "_active": false
+        },
+        "CertC++-CTR54": {
+            "_active": false
+        },
+        "CertC++-CTR56": {
+            "_active": false
+        },
+        "CertC++-DCL30": {
+            "_active": false
+        },
+        "CertC++-DCL39": {
+            "_active": false
+        },
+        "CertC++-DCL40": {
+            "_active": false
+        },
+        "CertC++-DCL50": {
+            "_active": false
+        },
+        "CertC++-DCL51": {
+            "_active": false
+        },
+        "CertC++-DCL52": {
+            "_active": false
+        },
+        "CertC++-DCL53": {
+            "_active": false
+        },
+        "CertC++-DCL54": {
+            "_active": false
+        },
+        "CertC++-DCL55": {
+            "_active": false
+        },
+        "CertC++-DCL56": {
+            "_active": false
+        },
+        "CertC++-DCL57": {
+            "_active": false
+        },
+        "CertC++-DCL58": {
+            "_active": false
+        },
+        "CertC++-DCL59": {
+            "_active": false
+        },
+        "CertC++-DCL60": {
+            "_active": false
+        },
+        "CertC++-ENV30": {
+            "_active": false
+        },
+        "CertC++-ENV31": {
+            "_active": false
+        },
+        "CertC++-ENV32": {
+            "_active": false
+        },
+        "CertC++-ENV33": {
+            "_active": false
+        },
+        "CertC++-ERR30": {
+            "_active": false
+        },
+        "CertC++-ERR32": {
+            "_active": false
+        },
+        "CertC++-ERR33": {
+            "_active": false
+        },
+        "CertC++-ERR34": {
+            "_active": false
+        },
+        "CertC++-ERR51": {
+            "_active": false
+        },
+        "CertC++-ERR52": {
+            "_active": false
+        },
+        "CertC++-ERR53": {
+            "_active": false
+        },
+        "CertC++-ERR54": {
+            "_active": false
+        },
+        "CertC++-ERR55": {
+            "_active": false
+        },
+        "CertC++-ERR58": {
+            "_active": false
+        },
+        "CertC++-ERR60": {
+            "_active": false
+        },
+        "CertC++-ERR61": {
+            "_active": false
+        },
+        "CertC++-ERR62": {
+            "_active": false
+        },
+        "CertC++-EXP34": {
+            "_active": false
+        },
+        "CertC++-EXP35": {
+            "_active": false
+        },
+        "CertC++-EXP36": {
+            "_active": false
+        },
+        "CertC++-EXP37": {
+            "_active": false
+        },
+        "CertC++-EXP39": {
+            "_active": false
+        },
+        "CertC++-EXP42": {
+            "_active": false
+        },
+        "CertC++-EXP45": {
+            "_active": false
+        },
+        "CertC++-EXP46": {
+            "_active": false
+        },
+        "CertC++-EXP47": {
+            "_active": false
+        },
+        "CertC++-EXP50": {
+            "_active": false
+        },
+        "CertC++-EXP51": {
+            "_active": false
+        },
+        "CertC++-EXP52": {
+            "_active": false
+        },
+        "CertC++-EXP53": {
+            "_active": false
+        },
+        "CertC++-EXP54": {
+            "_active": false
+        },
+        "CertC++-EXP55": {
+            "_active": false
+        },
+        "CertC++-EXP58": {
+            "_active": false
+        },
+        "CertC++-EXP59": {
+            "_active": false
+        },
+        "CertC++-EXP61": {
+            "_active": false
+        },
+        "CertC++-EXP62": {
+            "_active": false
+        },
+        "CertC++-EXP63": {
+            "_active": false
+        },
+        "CertC++-FIO30": {
+            "_active": false
+        },
+        "CertC++-FIO34": {
+            "_active": false
+        },
+        "CertC++-FIO37": {
+            "_active": false
+        },
+        "CertC++-FIO38": {
+            "_active": false
+        },
+        "CertC++-FIO39": {
+            "_active": false
+        },
+        "CertC++-FIO40": {
+            "_active": false
+        },
+        "CertC++-FIO41": {
+            "_active": false
+        },
+        "CertC++-FIO42": {
+            "_active": false
+        },
+        "CertC++-FIO47": {
+            "_active": false
+        },
+        "CertC++-FIO50": {
+            "_active": false
+        },
+        "CertC++-FIO51": {
+            "_active": false
+        },
+        "CertC++-FLP30": {
+            "_active": false
+        },
+        "CertC++-FLP32": {
+            "_active": false
+        },
+        "CertC++-FLP34": {
+            "_active": false
+        },
+        "CertC++-FLP36": {
+            "_active": false
+        },
+        "CertC++-FLP37": {
+            "_active": false
+        },
+        "CertC++-INT30": {
+            "_active": false
+        },
+        "CertC++-INT31": {
+            "_active": false
+        },
+        "CertC++-INT32": {
+            "_active": false
+        },
+        "CertC++-INT33": {
+            "_active": false
+        },
+        "CertC++-INT34": {
+            "_active": false
+        },
+        "CertC++-INT35": {
+            "_active": false
+        },
+        "CertC++-INT36": {
+            "_active": false
+        },
+        "CertC++-INT50": {
+            "_active": false
+        },
+        "CertC++-MEM30": {
+            "_active": false
+        },
+        "CertC++-MEM31": {
+            "_active": false
+        },
+        "CertC++-MEM34": {
+            "_active": false
+        },
+        "CertC++-MEM35": {
+            "_active": false
+        },
+        "CertC++-MEM36": {
+            "_active": false
+        },
+        "CertC++-MEM50": {
+            "_active": false
+        },
+        "CertC++-MEM51": {
+            "_active": false
+        },
+        "CertC++-MEM54": {
+            "_active": false
+        },
+        "CertC++-MEM56": {
+            "_active": false
+        },
+        "CertC++-MSC30": {
+            "_active": false
+        },
+        "CertC++-MSC32": {
+            "_active": false
+        },
+        "CertC++-MSC33": {
+            "_active": false
+        },
+        "CertC++-MSC37": {
+            "_active": false
+        },
+        "CertC++-MSC38": {
+            "_active": false
+        },
+        "CertC++-MSC39": {
+            "_active": false
+        },
+        "CertC++-MSC40": {
+            "_active": false
+        },
+        "CertC++-MSC50": {
+            "_active": false
+        },
+        "CertC++-MSC51": {
+            "_active": false
+        },
+        "CertC++-MSC52": {
+            "_active": false
+        },
+        "CertC++-MSC53": {
+            "_active": false
+        },
+        "CertC++-OOP50": {
+            "_active": false
+        },
+        "CertC++-OOP51": {
+            "_active": false
+        },
+        "CertC++-OOP52": {
+            "_active": false
+        },
+        "CertC++-OOP53": {
+            "_active": false
+        },
+        "CertC++-OOP54": {
+            "_active": false
+        },
+        "CertC++-OOP55": {
+            "_active": false
+        },
+        "CertC++-OOP57": {
+            "_active": false
+        },
+        "CertC++-PRE30": {
+            "_active": false
+        },
+        "CertC++-PRE31": {
+            "_active": false
+        },
+        "CertC++-PRE32": {
+            "_active": false
+        },
+        "CertC++-SIG31": {
+            "_active": false
+        },
+        "CertC++-SIG34": {
+            "_active": false
+        },
+        "CertC++-SIG35": {
+            "_active": false
+        },
+        "CertC++-STR30": {
+            "_active": false
+        },
+        "CertC++-STR31": {
+            "_active": false
+        },
+        "CertC++-STR32": {
+            "_active": false
+        },
+        "CertC++-STR34": {
+            "_active": false
+        },
+        "CertC++-STR37": {
+            "_active": false
+        },
+        "CertC++-STR38": {
+            "_active": false
+        },
+        "CertC++-STR50": {
+            "_active": false
+        },
+        "CertC++-STR51": {
+            "_active": false
+        },
+        "CertC++-STR52": {
+            "_active": false
+        },
+        "CertC-ARR01": {
+            "_active": false
+        },
+        "CertC-ARR02": {
+            "_active": false
+        },
+        "CertC-ARR30": {
+            "_active": false
+        },
+        "CertC-ARR32": {
+            "_active": false
+        },
+        "CertC-ARR36": {
+            "_active": false
+        },
+        "CertC-ARR37": {
+            "_active": false
+        },
+        "CertC-ARR38": {
+            "_active": false
+        },
+        "CertC-ARR39": {
+            "_active": false
+        },
+        "CertC-CON30": {
+            "_active": false
+        },
+        "CertC-CON31": {
+            "_active": false
+        },
+        "CertC-CON32": {
+            "_active": false
+        },
+        "CertC-CON33": {
+            "_active": false
+        },
+        "CertC-CON34": {
+            "_active": false
+        },
+        "CertC-CON35": {
+            "_active": false
+        },
+        "CertC-CON36": {
+            "_active": false
+        },
+        "CertC-CON37": {
+            "_active": false
+        },
+        "CertC-CON38": {
+            "_active": false
+        },
+        "CertC-CON39": {
+            "_active": false
+        },
+        "CertC-CON40": {
+            "_active": false
+        },
+        "CertC-CON41": {
+            "_active": false
+        },
+        "CertC-CON43": {
+            "_active": false
+        },
+        "CertC-DCL00": {
+            "_active": false
+        },
+        "CertC-DCL01": {
+            "_active": false
+        },
+        "CertC-DCL02": {
+            "_active": false
+        },
+        "CertC-DCL03": {
+            "_active": false
+        },
+        "CertC-DCL04": {
+            "_active": false
+        },
+        "CertC-DCL05": {
+            "_active": false
+        },
+        "CertC-DCL06": {
+            "_active": false
+        },
+        "CertC-DCL07": {
+            "_active": false
+        },
+        "CertC-DCL09": {
+            "_active": false
+        },
+        "CertC-DCL11": {
+            "_active": false
+        },
+        "CertC-DCL12": {
+            "_active": false
+        },
+        "CertC-DCL13": {
+            "_active": false
+        },
+        "CertC-DCL15": {
+            "_active": false
+        },
+        "CertC-DCL16": {
+            "_active": false
+        },
+        "CertC-DCL18": {
+            "_active": false
+        },
+        "CertC-DCL19": {
+            "_active": false
+        },
+        "CertC-DCL20": {
+            "_active": false
+        },
+        "CertC-DCL21": {
+            "_active": false
+        },
+        "CertC-DCL23": {
+            "_active": false
+        },
+        "CertC-DCL30": {
+            "_active": false
+        },
+        "CertC-DCL31": {
+            "_active": false
+        },
+        "CertC-DCL36": {
+            "_active": false
+        },
+        "CertC-DCL37": {
+            "_active": false
+        },
+        "CertC-DCL38": {
+            "_active": false
+        },
+        "CertC-DCL39": {
+            "_active": false
+        },
+        "CertC-DCL40": {
+            "_active": false
+        },
+        "CertC-DCL41": {
+            "_active": false
+        },
+        "CertC-ENV30": {
+            "_active": false
+        },
+        "CertC-ENV31": {
+            "_active": false
+        },
+        "CertC-ENV32": {
+            "_active": false
+        },
+        "CertC-ENV33": {
+            "_active": false
+        },
+        "CertC-ERR07": {
+            "_active": false
+        },
+        "CertC-ERR30": {
+            "_active": false
+        },
+        "CertC-ERR32": {
+            "_active": false
+        },
+        "CertC-ERR33": {
+            "_active": false
+        },
+        "CertC-ERR34": {
+            "_active": false
+        },
+        "CertC-EXP00": {
+            "_active": false
+        },
+        "CertC-EXP02": {
+            "_active": false
+        },
+        "CertC-EXP05": {
+            "_active": false
+        },
+        "CertC-EXP07": {
+            "_active": false
+        },
+        "CertC-EXP10": {
+            "_active": false
+        },
+        "CertC-EXP12": {
+            "_active": false
+        },
+        "CertC-EXP14": {
+            "_active": false
+        },
+        "CertC-EXP15": {
+            "_active": false
+        },
+        "CertC-EXP19": {
+            "_active": false
+        },
+        "CertC-EXP20": {
+            "_active": false
+        },
+        "CertC-EXP30": {
+            "_active": false
+        },
+        "CertC-EXP32": {
+            "_active": false
+        },
+        "CertC-EXP33": {
+            "_active": false
+        },
+        "CertC-EXP34": {
+            "_active": false
+        },
+        "CertC-EXP35": {
+            "_active": false
+        },
+        "CertC-EXP36": {
+            "_active": false
+        },
+        "CertC-EXP37": {
+            "_active": false
+        },
+        "CertC-EXP39": {
+            "_active": false
+        },
+        "CertC-EXP40": {
+            "_active": false
+        },
+        "CertC-EXP42": {
+            "_active": false
+        },
+        "CertC-EXP43": {
+            "_active": false
+        },
+        "CertC-EXP44": {
+            "_active": false
+        },
+        "CertC-EXP45": {
+            "_active": false
+        },
+        "CertC-EXP46": {
+            "_active": false
+        },
+        "CertC-EXP47": {
+            "_active": false
+        },
+        "CertC-FIO30": {
+            "_active": false
+        },
+        "CertC-FIO34": {
+            "_active": false
+        },
+        "CertC-FIO37": {
+            "_active": false
+        },
+        "CertC-FIO38": {
+            "_active": false
+        },
+        "CertC-FIO39": {
+            "_active": false
+        },
+        "CertC-FIO40": {
+            "_active": false
+        },
+        "CertC-FIO41": {
+            "_active": false
+        },
+        "CertC-FIO42": {
+            "_active": false
+        },
+        "CertC-FIO47": {
+            "_active": false
+        },
+        "CertC-FLP02": {
+            "_active": false
+        },
+        "CertC-FLP04": {
+            "_active": false
+        },
+        "CertC-FLP06": {
+            "_active": false
+        },
+        "CertC-FLP07": {
+            "_active": false
+        },
+        "CertC-FLP30": {
+            "_active": false
+        },
+        "CertC-FLP32": {
+            "_active": false
+        },
+        "CertC-FLP34": {
+            "_active": false
+        },
+        "CertC-FLP36": {
+            "_active": false
+        },
+        "CertC-FLP37": {
+            "_active": false
+        },
+        "CertC-INT00": {
+            "_active": false
+        },
+        "CertC-INT01": {
+            "_active": false
+        },
+        "CertC-INT02": {
+            "_active": false
+        },
+        "CertC-INT05": {
+            "_active": false
+        },
+        "CertC-INT07": {
+            "_active": false
+        },
+        "CertC-INT08": {
+            "_active": false
+        },
+        "CertC-INT09": {
+            "_active": false
+        },
+        "CertC-INT12": {
+            "_active": false
+        },
+        "CertC-INT13": {
+            "_active": false
+        },
+        "CertC-INT15": {
+            "_active": false
+        },
+        "CertC-INT17": {
+            "_active": false
+        },
+        "CertC-INT30": {
+            "_active": false
+        },
+        "CertC-INT31": {
+            "_active": false
+        },
+        "CertC-INT32": {
+            "_active": false
+        },
+        "CertC-INT33": {
+            "_active": false
+        },
+        "CertC-INT34": {
+            "_active": false
+        },
+        "CertC-INT35": {
+            "_active": false
+        },
+        "CertC-INT36": {
+            "_active": false
+        },
+        "CertC-MEM01": {
+            "_active": false
+        },
+        "CertC-MEM02": {
+            "_active": false
+        },
+        "CertC-MEM30": {
+            "_active": false
+        },
+        "CertC-MEM31": {
+            "_active": false
+        },
+        "CertC-MEM33": {
+            "_active": false
+        },
+        "CertC-MEM34": {
+            "_active": false
+        },
+        "CertC-MEM35": {
+            "_active": false
+        },
+        "CertC-MEM36": {
+            "_active": false
+        },
+        "CertC-MSC12": {
+            "_active": false
+        },
+        "CertC-MSC24": {
+            "_active": false
+        },
+        "CertC-MSC30": {
+            "_active": false
+        },
+        "CertC-MSC32": {
+            "_active": false
+        },
+        "CertC-MSC33": {
+            "_active": false
+        },
+        "CertC-MSC37": {
+            "_active": false
+        },
+        "CertC-MSC38": {
+            "_active": false
+        },
+        "CertC-MSC39": {
+            "_active": false
+        },
+        "CertC-MSC40": {
+            "_active": false
+        },
+        "CertC-POS30": {
+            "_active": false
+        },
+        "CertC-POS33": {
+            "_active": false
+        },
+        "CertC-POS34": {
+            "_active": false
+        },
+        "CertC-POS35": {
+            "_active": false
+        },
+        "CertC-POS36": {
+            "_active": false
+        },
+        "CertC-POS37": {
+            "_active": false
+        },
+        "CertC-POS39": {
+            "_active": false
+        },
+        "CertC-POS44": {
+            "_active": false
+        },
+        "CertC-POS47": {
+            "_active": false
+        },
+        "CertC-POS49": {
+            "_active": false
+        },
+        "CertC-POS54": {
+            "_active": false
+        },
+        "CertC-PRE00": {
+            "_active": false
+        },
+        "CertC-PRE01": {
+            "_active": false
+        },
+        "CertC-PRE02": {
+            "_active": false
+        },
+        "CertC-PRE03": {
+            "_active": false
+        },
+        "CertC-PRE04": {
+            "_active": false
+        },
+        "CertC-PRE05": {
+            "_active": false
+        },
+        "CertC-PRE06": {
+            "_active": false
+        },
+        "CertC-PRE07": {
+            "_active": false
+        },
+        "CertC-PRE08": {
+            "_active": false
+        },
+        "CertC-PRE09": {
+            "_active": false
+        },
+        "CertC-PRE10": {
+            "_active": false
+        },
+        "CertC-PRE11": {
+            "_active": false
+        },
+        "CertC-PRE12": {
+            "_active": false
+        },
+        "CertC-PRE13": {
+            "_active": false
+        },
+        "CertC-PRE30": {
+            "_active": false
+        },
+        "CertC-PRE31": {
+            "_active": false
+        },
+        "CertC-PRE32": {
+            "_active": false
+        },
+        "CertC-SIG30": {
+            "_active": false
+        },
+        "CertC-SIG31": {
+            "_active": false
+        },
+        "CertC-SIG34": {
+            "_active": false
+        },
+        "CertC-SIG35": {
+            "_active": false
+        },
+        "CertC-STR04": {
+            "_active": false
+        },
+        "CertC-STR05": {
+            "_active": false
+        },
+        "CertC-STR07": {
+            "_active": false
+        },
+        "CertC-STR09": {
+            "_active": false
+        },
+        "CertC-STR10": {
+            "_active": false
+        },
+        "CertC-STR11": {
+            "_active": false
+        },
+        "CertC-STR30": {
+            "_active": false
+        },
+        "CertC-STR31": {
+            "_active": false
+        },
+        "CertC-STR32": {
+            "_active": false
+        },
+        "CertC-STR34": {
+            "_active": false
+        },
+        "CertC-STR37": {
+            "_active": false
+        },
+        "CertC-STR38": {
+            "_active": false
+        },
+        "CloneDetection": {
+            "_active": false
+        },
+        "CodingStyle-AllmanBraces": {
+            "_active": false
+        },
+        "CodingStyle-CapitalizeFunctions": {
+            "_active": false
+        },
+        "CodingStyle-FileExtensionNaming": {
+            "_active": false
+        },
+        "CodingStyle-FilenameNaming": {
+            "_active": false
+        },
+        "CodingStyle-LineBreaks": {
+            "_active": false
+        },
+        "CodingStyle-LinesOfCodeInFile": {
+            "_active": false
+        },
+        "CodingStyle-MaxOneStmtPerLine": {
+            "_active": false
+        },
+        "CodingStyle-MaximumLineLength": {
+            "_active": false
+        },
+        "CodingStyle-MisalignedIfEndIf": {
+            "_active": false
+        },
+        "CodingStyle-Naming.Class": {
+            "_active": false
+        },
+        "CodingStyle-Naming.ClassField": {
+            "_active": false
+        },
+        "CodingStyle-Naming.Concept": {
+            "_active": false
+        },
+        "CodingStyle-Naming.Enum": {
+            "_active": false
+        },
+        "CodingStyle-Naming.Enumerator": {
+            "_active": false
+        },
+        "CodingStyle-Naming.Function": {
+            "_active": false
+        },
+        "CodingStyle-Naming.GlobalVariable": {
+            "_active": false
+        },
+        "CodingStyle-Naming.Label": {
+            "_active": false
+        },
+        "CodingStyle-Naming.LocalVariable": {
+            "_active": false
+        },
+        "CodingStyle-Naming.Macro": {
+            "_active": false
+        },
+        "CodingStyle-Naming.Method": {
+            "_active": false
+        },
+        "CodingStyle-Naming.Namespace": {
+            "_active": false
+        },
+        "CodingStyle-Naming.NamespaceAlias": {
+            "_active": false
+        },
+        "CodingStyle-Naming.Parameter": {
+            "_active": false
+        },
+        "CodingStyle-Naming.StaticField": {
+            "_active": false
+        },
+        "CodingStyle-Naming.StaticMethod": {
+            "_active": false
+        },
+        "CodingStyle-Naming.Struct": {
+            "_active": false
+        },
+        "CodingStyle-Naming.StructField": {
+            "_active": false
+        },
+        "CodingStyle-Naming.TemplateClass": {
+            "_active": false
+        },
+        "CodingStyle-Naming.TemplateConstParameter": {
+            "_active": false
+        },
+        "CodingStyle-Naming.TemplateStaticField": {
+            "_active": false
+        },
+        "CodingStyle-Naming.TemplateTypeParameter": {
+            "_active": false
+        },
+        "CodingStyle-Naming.TypeAlias": {
+            "_active": false
+        },
+        "CodingStyle-Naming.Typedef": {
+            "_active": false
+        },
+        "CodingStyle-Naming.Union": {
+            "_active": false
+        },
+        "CodingStyle-Naming.UserType": {
+            "_active": false
+        },
+        "CodingStyle-NoBlankLinesAtBraces": {
+            "_active": false
+        },
+        "CodingStyle-NoDoubleUnderscoreInMacro": {
+            "_active": false
+        },
+        "CodingStyle-NoSingleCharIdentifier": {
+            "_active": false
+        },
+        "CodingStyle-NoTabs": {
+            "_active": false
+        },
+        "CodingStyle-NoTrailingWhitespace": {
+            "_active": false
+        },
+        "CodingStyle-NoWhitespaceMemberSelection": {
+            "_active": false
+        },
+        "CodingStyle-NoWhitespacePointerReference": {
+            "_active": false
+        },
+        "CodingStyle-NoWhitespacePointerReferenceInverse": {
+            "_active": false
+        },
+        "CodingStyle-NoWhitespaceUnaryOperator": {
+            "_active": false
+        },
+        "CodingStyle-SourceFileNaming": {
+            "_active": false
+        },
+        "CodingStyle-StrongTypeViolations": {
+            "_active": false
+        },
+        "CodingStyle-TooManyIncludes": {
+            "_active": false
+        },
+        "CodingStyle-WhitesmithBraces": {
+            "_active": false
+        },
+        "CodingStyle-WhitespaceNextToOperator": {
+            "_active": false
+        },
+        "CommentNextLine": {
+            "_active": true
+        },
+        "CycleDetection-CallgraphCycles": {
+            "_active": false
+        },
+        "CycleDetection-IncludeCycles": {
+            "_active": false
+        },
+        "DeadByEntity": {
+            "_active": false,
+            "justification": {
+                "in_next_comment": true,
+                "in_previous_comment": true
+            }
+        },
+        "DeadCodeDetection": {
+            "_active": false
+        },
+        "FaultDetection-AlternatingInputOutput": {
+            "_active": false
+        },
+        "FaultDetection-BadEnumValue": {
+            "_active": false
+        },
+        "FaultDetection-BufferOverflow": {
+            "_active": false
+        },
+        "FaultDetection-DeadBranches": {
+            "_active": false
+        },
+        "FaultDetection-DeadCatch": {
+            "_active": false
+        },
+        "FaultDetection-DivisionByZero": {
+            "_active": false
+        },
+        "FaultDetection-DoubleFree": {
+            "_active": false
+        },
+        "FaultDetection-EscapingLocalAddress": {
+            "_active": false
+        },
+        "FaultDetection-ExceptionInsideThrow": {
+            "_active": false
+        },
+        "FaultDetection-ExceptionSpecificationViolation": {
+            "_active": false
+        },
+        "FaultDetection-FileModeConflict": {
+            "_active": false
+        },
+        "FaultDetection-ForbiddenOperations": {
+            "_active": false
+        },
+        "FaultDetection-FunctionMarker": {
+            "_active": false
+        },
+        "FaultDetection-IndirectAssignmentOverflow": {
+            "_active": false
+        },
+        "FaultDetection-IntegerOverflow": {
+            "_active": false
+        },
+        "FaultDetection-InvalidArgumentInCall": {
+            "_active": false
+        },
+        "FaultDetection-MemoryLeak": {
+            "_active": false,
+            "resources": [
+                "C++ArrayHeapMemory",
+                "C++HeapMemory",
+                "HeapMemory"
+            ]
+        },
+        "FaultDetection-MissingRequiredOperations": {
+            "_active": false
+        },
+        "FaultDetection-NoexceptViolations": {
+            "_active": false
+        },
+        "FaultDetection-NullPointerDereference": {
+            "_active": false
+        },
+        "FaultDetection-OutOfBounds": {
+            "_active": false,
+            "report_unknown_index": true
+        },
+        "FaultDetection-RemovableStatements": {
+            "_active": false
+        },
+        "FaultDetection-StackFree": {
+            "_active": false
+        },
+        "FaultDetection-TaintAnalysis": {
+            "_active": false
+        },
+        "FaultDetection-UncaughtExceptionEscapingMain": {
+            "_active": false
+        },
+        "FaultDetection-UncaughtExceptionInXtor": {
+            "_active": false
+        },
+        "FaultDetection-UncaughtExceptionOutsideMain": {
+            "_active": false
+        },
+        "FaultDetection-UninitializedVariable": {
+            "_active": false
+        },
+        "FaultDetection-UnrelatedPointerComparison": {
+            "_active": false
+        },
+        "FaultDetection-UnrelatedPointerSubtraction": {
+            "_active": false
+        },
+        "FaultDetection-UnusedAssignments": {
+            "_active": false
+        },
+        "FaultDetection-UseAfterFree": {
+            "_active": false
+        },
+        "FaultDetection-WrongReleaseFunction": {
+            "_active": false
+        },
+        "Generic-NoCompilerWarnings": {
+            "_active": false,
+            "reported_severities": [
+                "error"
+            ]
+        },
+        "Generic-NoLinkerWarnings": {
+            "_active": false,
+            "reported_severities": [
+                "error"
+            ]
+        },
+        "Metric-HIS.CALLS": {
+            "_active": false
+        },
+        "Metric-HIS.COMF": {
+            "_active": false
+        },
+        "Metric-HIS.GOTO": {
+            "_active": false
+        },
+        "Metric-HIS.PATH": {
+            "_active": false
+        },
+        "Metric-HIS.VG": {
+            "_active": false
+        },
+        "Metric-Lines.LOC": {
+            "_active": false
+        },
+        "MisraC++-0.1.1": {
+            "_active": true
+        },
+        "MisraC++-0.1.10": {
+            "_active": true
+        },
+        "MisraC++-0.1.11": {
+            "_active": true
+        },
+        "MisraC++-0.1.12": {
+            "_active": true
+        },
+        "MisraC++-0.1.2": {
+            "_active": true
+        },
+        "MisraC++-0.1.3": {
+            "_active": true
+        },
+        "MisraC++-0.1.4": {
+            "_active": true
+        },
+        "MisraC++-0.1.5": {
+            "_active": true
+        },
+        "MisraC++-0.1.6": {
+            "_active": true
+        },
+        "MisraC++-0.1.7": {
+            "_active": true
+        },
+        "MisraC++-0.1.8": {
+            "_active": true
+        },
+        "MisraC++-0.1.9": {
+            "_active": true
+        },
+        "MisraC++-0.2.1": {
+            "_active": true
+        },
+        "MisraC++-0.3.1": {
+            "_active": true
+        },
+        "MisraC++-0.3.2": {
+            "_active": true
+        },
+        "MisraC++-0.4.2": {
+            "_active": true
+        },
+        "MisraC++-1.0.1": {
+            "_active": true
+        },
+        "MisraC++-10.1.1": {
+            "_active": true
+        },
+        "MisraC++-10.1.2": {
+            "_active": true
+        },
+        "MisraC++-10.1.3": {
+            "_active": true
+        },
+        "MisraC++-10.2.1": {
+            "_active": true
+        },
+        "MisraC++-10.3.1": {
+            "_active": true
+        },
+        "MisraC++-10.3.2": {
+            "_active": true
+        },
+        "MisraC++-10.3.3": {
+            "_active": true
+        },
+        "MisraC++-11.0.1": {
+            "_active": true
+        },
+        "MisraC++-12.1.1": {
+            "_active": true
+        },
+        "MisraC++-12.1.2": {
+            "_active": true
+        },
+        "MisraC++-12.1.3": {
+            "_active": true
+        },
+        "MisraC++-12.8.1": {
+            "_active": true
+        },
+        "MisraC++-12.8.2": {
+            "_active": true
+        },
+        "MisraC++-14.5.1": {
+            "_active": true
+        },
+        "MisraC++-14.5.2": {
+            "_active": true
+        },
+        "MisraC++-14.5.3": {
+            "_active": true
+        },
+        "MisraC++-14.6.1": {
+            "_active": true
+        },
+        "MisraC++-14.6.2": {
+            "_active": true
+        },
+        "MisraC++-14.7.1": {
+            "_active": true
+        },
+        "MisraC++-14.7.2": {
+            "_active": true
+        },
+        "MisraC++-14.7.3": {
+            "_active": true
+        },
+        "MisraC++-14.8.1": {
+            "_active": true
+        },
+        "MisraC++-14.8.2": {
+            "_active": true
+        },
+        "MisraC++-15.0.1": {
+            "_active": true
+        },
+        "MisraC++-15.0.2": {
+            "_active": true
+        },
+        "MisraC++-15.0.3": {
+            "_active": true
+        },
+        "MisraC++-15.1.1": {
+            "_active": true
+        },
+        "MisraC++-15.1.2": {
+            "_active": true
+        },
+        "MisraC++-15.1.3": {
+            "_active": true
+        },
+        "MisraC++-15.3.1": {
+            "_active": true
+        },
+        "MisraC++-15.3.2": {
+            "_active": true
+        },
+        "MisraC++-15.3.3": {
+            "_active": true
+        },
+        "MisraC++-15.3.4": {
+            "_active": true
+        },
+        "MisraC++-15.3.5": {
+            "_active": true
+        },
+        "MisraC++-15.3.6": {
+            "_active": true
+        },
+        "MisraC++-15.3.7": {
+            "_active": true
+        },
+        "MisraC++-15.4.1": {
+            "_active": true
+        },
+        "MisraC++-15.5.1": {
+            "_active": true
+        },
+        "MisraC++-15.5.2": {
+            "_active": true
+        },
+        "MisraC++-15.5.3": {
+            "_active": true
+        },
+        "MisraC++-16.0.1": {
+            "_active": true
+        },
+        "MisraC++-16.0.2": {
+            "_active": true
+        },
+        "MisraC++-16.0.3": {
+            "_active": true
+        },
+        "MisraC++-16.0.4": {
+            "_active": true
+        },
+        "MisraC++-16.0.5": {
+            "_active": true
+        },
+        "MisraC++-16.0.6": {
+            "_active": true
+        },
+        "MisraC++-16.0.7": {
+            "_active": true
+        },
+        "MisraC++-16.0.8": {
+            "_active": true
+        },
+        "MisraC++-16.1.1": {
+            "_active": true
+        },
+        "MisraC++-16.1.2": {
+            "_active": true
+        },
+        "MisraC++-16.2.1": {
+            "_active": true
+        },
+        "MisraC++-16.2.2": {
+            "_active": true
+        },
+        "MisraC++-16.2.3": {
+            "_active": true
+        },
+        "MisraC++-16.2.4": {
+            "_active": true
+        },
+        "MisraC++-16.2.5": {
+            "_active": true
+        },
+        "MisraC++-16.2.6": {
+            "_active": true
+        },
+        "MisraC++-16.3.1": {
+            "_active": true
+        },
+        "MisraC++-16.3.2": {
+            "_active": true
+        },
+        "MisraC++-16.6.1": {
+            "_active": true
+        },
+        "MisraC++-17.0.1": {
+            "_active": true
+        },
+        "MisraC++-17.0.2": {
+            "_active": true
+        },
+        "MisraC++-17.0.3": {
+            "_active": true
+        },
+        "MisraC++-17.0.5": {
+            "_active": true
+        },
+        "MisraC++-18.0.1": {
+            "_active": true
+        },
+        "MisraC++-18.0.2": {
+            "_active": true
+        },
+        "MisraC++-18.0.3": {
+            "_active": true
+        },
+        "MisraC++-18.0.4": {
+            "_active": true
+        },
+        "MisraC++-18.0.5": {
+            "_active": true
+        },
+        "MisraC++-18.2.1": {
+            "_active": true
+        },
+        "MisraC++-18.4.1": {
+            "_active": true
+        },
+        "MisraC++-18.7.1": {
+            "_active": true
+        },
+        "MisraC++-19.3.1": {
+            "_active": true
+        },
+        "MisraC++-2.10.1": {
+            "_active": true
+        },
+        "MisraC++-2.10.2": {
+            "_active": true
+        },
+        "MisraC++-2.10.3": {
+            "_active": true
+        },
+        "MisraC++-2.10.4": {
+            "_active": true
+        },
+        "MisraC++-2.10.5": {
+            "_active": true
+        },
+        "MisraC++-2.10.6": {
+            "_active": true
+        },
+        "MisraC++-2.13.1": {
+            "_active": true
+        },
+        "MisraC++-2.13.2": {
+            "_active": true
+        },
+        "MisraC++-2.13.3": {
+            "_active": true
+        },
+        "MisraC++-2.13.4": {
+            "_active": true
+        },
+        "MisraC++-2.13.5": {
+            "_active": true
+        },
+        "MisraC++-2.3.1": {
+            "_active": true
+        },
+        "MisraC++-2.5.1": {
+            "_active": true
+        },
+        "MisraC++-2.7.1": {
+            "_active": true
+        },
+        "MisraC++-2.7.2": {
+            "_active": true
+        },
+        "MisraC++-2.7.3": {
+            "_active": true
+        },
+        "MisraC++-27.0.1": {
+            "_active": true
+        },
+        "MisraC++-3.1.1": {
+            "_active": true
+        },
+        "MisraC++-3.1.2": {
+            "_active": true
+        },
+        "MisraC++-3.1.3": {
+            "_active": true
+        },
+        "MisraC++-3.2.1": {
+            "_active": true
+        },
+        "MisraC++-3.2.2": {
+            "_active": true
+        },
+        "MisraC++-3.2.3": {
+            "_active": true
+        },
+        "MisraC++-3.2.4": {
+            "_active": true
+        },
+        "MisraC++-3.3.1": {
+            "_active": true
+        },
+        "MisraC++-3.3.2": {
+            "_active": true
+        },
+        "MisraC++-3.4.1": {
+            "_active": true
+        },
+        "MisraC++-3.9.1": {
+            "_active": true
+        },
+        "MisraC++-3.9.2": {
+            "_active": true
+        },
+        "MisraC++-3.9.3": {
+            "_active": true
+        },
+        "MisraC++-4.10.1": {
+            "_active": true
+        },
+        "MisraC++-4.10.2": {
+            "_active": true
+        },
+        "MisraC++-4.5.1": {
+            "_active": true
+        },
+        "MisraC++-4.5.2": {
+            "_active": true
+        },
+        "MisraC++-4.5.3": {
+            "_active": true
+        },
+        "MisraC++-5.0.1": {
+            "_active": true
+        },
+        "MisraC++-5.0.10": {
+            "_active": true
+        },
+        "MisraC++-5.0.11": {
+            "_active": true
+        },
+        "MisraC++-5.0.12": {
+            "_active": true
+        },
+        "MisraC++-5.0.13": {
+            "_active": true
+        },
+        "MisraC++-5.0.14": {
+            "_active": true
+        },
+        "MisraC++-5.0.15": {
+            "_active": true
+        },
+        "MisraC++-5.0.16": {
+            "_active": true
+        },
+        "MisraC++-5.0.17": {
+            "_active": true
+        },
+        "MisraC++-5.0.18": {
+            "_active": true
+        },
+        "MisraC++-5.0.19": {
+            "_active": true
+        },
+        "MisraC++-5.0.2": {
+            "_active": true
+        },
+        "MisraC++-5.0.20": {
+            "_active": true
+        },
+        "MisraC++-5.0.21": {
+            "_active": true
+        },
+        "MisraC++-5.0.3": {
+            "_active": true
+        },
+        "MisraC++-5.0.4": {
+            "_active": true
+        },
+        "MisraC++-5.0.5": {
+            "_active": true
+        },
+        "MisraC++-5.0.6": {
+            "_active": true
+        },
+        "MisraC++-5.0.7": {
+            "_active": true
+        },
+        "MisraC++-5.0.8": {
+            "_active": true
+        },
+        "MisraC++-5.0.9": {
+            "_active": true
+        },
+        "MisraC++-5.14.1": {
+            "_active": true
+        },
+        "MisraC++-5.17.1": {
+            "_active": true
+        },
+        "MisraC++-5.18.1": {
+            "_active": true
+        },
+        "MisraC++-5.19.1": {
+            "_active": true
+        },
+        "MisraC++-5.2.1": {
+            "_active": true
+        },
+        "MisraC++-5.2.10": {
+            "_active": true
+        },
+        "MisraC++-5.2.11": {
+            "_active": true
+        },
+        "MisraC++-5.2.12": {
+            "_active": true
+        },
+        "MisraC++-5.2.2": {
+            "_active": true
+        },
+        "MisraC++-5.2.3": {
+            "_active": true
+        },
+        "MisraC++-5.2.4": {
+            "_active": true
+        },
+        "MisraC++-5.2.5": {
+            "_active": true
+        },
+        "MisraC++-5.2.6": {
+            "_active": true
+        },
+        "MisraC++-5.2.7": {
+            "_active": true
+        },
+        "MisraC++-5.2.8": {
+            "_active": true
+        },
+        "MisraC++-5.2.9": {
+            "_active": true
+        },
+        "MisraC++-5.3.1": {
+            "_active": true
+        },
+        "MisraC++-5.3.2": {
+            "_active": true
+        },
+        "MisraC++-5.3.3": {
+            "_active": true
+        },
+        "MisraC++-5.3.4": {
+            "_active": true
+        },
+        "MisraC++-5.8.1": {
+            "_active": true
+        },
+        "MisraC++-6.2.1": {
+            "_active": true
+        },
+        "MisraC++-6.2.2": {
+            "_active": true
+        },
+        "MisraC++-6.2.3": {
+            "_active": true
+        },
+        "MisraC++-6.3.1": {
+            "_active": true
+        },
+        "MisraC++-6.4.1": {
+            "_active": true
+        },
+        "MisraC++-6.4.2": {
+            "_active": true
+        },
+        "MisraC++-6.4.3": {
+            "_active": true
+        },
+        "MisraC++-6.4.4": {
+            "_active": true
+        },
+        "MisraC++-6.4.5": {
+            "_active": true
+        },
+        "MisraC++-6.4.6": {
+            "_active": true
+        },
+        "MisraC++-6.4.7": {
+            "_active": true
+        },
+        "MisraC++-6.4.8": {
+            "_active": true
+        },
+        "MisraC++-6.5.1": {
+            "_active": true
+        },
+        "MisraC++-6.5.2": {
+            "_active": true
+        },
+        "MisraC++-6.5.3": {
+            "_active": true
+        },
+        "MisraC++-6.5.4": {
+            "_active": true
+        },
+        "MisraC++-6.5.5": {
+            "_active": true
+        },
+        "MisraC++-6.5.6": {
+            "_active": true
+        },
+        "MisraC++-6.6.1": {
+            "_active": true
+        },
+        "MisraC++-6.6.2": {
+            "_active": true
+        },
+        "MisraC++-6.6.3": {
+            "_active": true
+        },
+        "MisraC++-6.6.4": {
+            "_active": true
+        },
+        "MisraC++-6.6.5": {
+            "_active": true
+        },
+        "MisraC++-7.1.1": {
+            "_active": true
+        },
+        "MisraC++-7.1.2": {
+            "_active": true
+        },
+        "MisraC++-7.2.1": {
+            "_active": true
+        },
+        "MisraC++-7.3.1": {
+            "_active": true
+        },
+        "MisraC++-7.3.2": {
+            "_active": true
+        },
+        "MisraC++-7.3.3": {
+            "_active": true
+        },
+        "MisraC++-7.3.4": {
+            "_active": true
+        },
+        "MisraC++-7.3.5": {
+            "_active": true
+        },
+        "MisraC++-7.3.6": {
+            "_active": true
+        },
+        "MisraC++-7.4.1": {
+            "_active": true
+        },
+        "MisraC++-7.4.2": {
+            "_active": true
+        },
+        "MisraC++-7.4.3": {
+            "_active": true
+        },
+        "MisraC++-7.5.1": {
+            "_active": true
+        },
+        "MisraC++-7.5.2": {
+            "_active": true
+        },
+        "MisraC++-7.5.3": {
+            "_active": true
+        },
+        "MisraC++-7.5.4": {
+            "_active": true
+        },
+        "MisraC++-8.0.1": {
+            "_active": true
+        },
+        "MisraC++-8.3.1": {
+            "_active": true
+        },
+        "MisraC++-8.4.1": {
+            "_active": true
+        },
+        "MisraC++-8.4.2": {
+            "_active": true
+        },
+        "MisraC++-8.4.3": {
+            "_active": true
+        },
+        "MisraC++-8.4.4": {
+            "_active": true
+        },
+        "MisraC++-8.5.1": {
+            "_active": true
+        },
+        "MisraC++-8.5.2": {
+            "_active": true
+        },
+        "MisraC++-8.5.3": {
+            "_active": true
+        },
+        "MisraC++-9.3.1": {
+            "_active": true
+        },
+        "MisraC++-9.3.2": {
+            "_active": true
+        },
+        "MisraC++-9.3.3": {
+            "_active": true
+        },
+        "MisraC++-9.5.1": {
+            "_active": true
+        },
+        "MisraC++-9.6.1": {
+            "_active": true
+        },
+        "MisraC++-9.6.2": {
+            "_active": true
+        },
+        "MisraC++-9.6.3": {
+            "_active": true
+        },
+        "MisraC++-9.6.4": {
+            "_active": true
+        },
+        "NextCodeline": {
+            "_active": false
+        },
+        "NextConstruct": {
+            "_active": false
+        },
+        "NextLine": {
+            "_active": false
+        },
+        "NextRoutine": {
+            "_active": false
+        },
+        "Parallelism-IncorrectCriticalRegion": {
+            "_active": false
+        },
+        "Parallelism-UnsafeVarAccess": {
+            "_active": false
+        },
+        "PreviousConstruct": {
+            "_active": false
+        },
+        "PreviousLine": {
+            "_active": false
+        },
+        "PreviousRoutine": {
+            "_active": false
+        },
+        "ProjectWide": {
+            "_active": true
+        },
+        "ProjectWideExternalAnnotations": {
+            "_active": false,
+            "project_comments": [
+                "AXIVION EXCEPTION STYLE CWE-561: THIS IS PERMITTED"
+            ]
+        },
+        "SameConstruct": {
+            "_active": false
+        },
+        "SameLine": {
+            "_active": false
+        },
+        "SameRoutine": {
+            "_active": false
+        },
+        "SecureCoding-5.1": {
+            "_active": false
+        },
+        "SecureCoding-5.10": {
+            "_active": false
+        },
+        "SecureCoding-5.12": {
+            "_active": false
+        },
+        "SecureCoding-5.13": {
+            "_active": false
+        },
+        "SecureCoding-5.15": {
+            "_active": false
+        },
+        "SecureCoding-5.17": {
+            "_active": false
+        },
+        "SecureCoding-5.18": {
+            "_active": false
+        },
+        "SecureCoding-5.19": {
+            "_active": false
+        },
+        "SecureCoding-5.2": {
+            "_active": false
+        },
+        "SecureCoding-5.21": {
+            "_active": false
+        },
+        "SecureCoding-5.23": {
+            "_active": false
+        },
+        "SecureCoding-5.25": {
+            "_active": false
+        },
+        "SecureCoding-5.26": {
+            "_active": false
+        },
+        "SecureCoding-5.28": {
+            "_active": false
+        },
+        "SecureCoding-5.3": {
+            "_active": false
+        },
+        "SecureCoding-5.30": {
+            "_active": false
+        },
+        "SecureCoding-5.31": {
+            "_active": false
+        },
+        "SecureCoding-5.32": {
+            "_active": false
+        },
+        "SecureCoding-5.34": {
+            "_active": false
+        },
+        "SecureCoding-5.35": {
+            "_active": false
+        },
+        "SecureCoding-5.36": {
+            "_active": false
+        },
+        "SecureCoding-5.38": {
+            "_active": false
+        },
+        "SecureCoding-5.4": {
+            "_active": false
+        },
+        "SecureCoding-5.40": {
+            "_active": false
+        },
+        "SecureCoding-5.43": {
+            "_active": false
+        },
+        "SecureCoding-5.44": {
+            "_active": false
+        },
+        "SecureCoding-5.45": {
+            "_active": false
+        },
+        "SecureCoding-5.5": {
+            "_active": false
+        },
+        "SecureCoding-5.6": {
+            "_active": false
+        },
+        "SecureCoding-5.7": {
+            "_active": false
+        },
+        "SecureCoding-5.8": {
+            "_active": false
+        },
+        "SecureCoding-5.9": {
+            "_active": false
+        },
+        "SelectedRoutine": {
+            "_active": false
+        },
+        "StaticSemanticAnalysis": {
+            "_active": true,
+            "semantics": {
+                "pointer_analysis": {
+                    "use_integer_zero_as_null": true
+                }
+            }
+        }
+    },
+    "_Format": "1.0",
+    "_VersionNum": [
+        7,
+        9,
+        4,
+        16514
+    ]
+}

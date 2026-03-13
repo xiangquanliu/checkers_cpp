@@ -1,0 +1,9 @@
+#include "cwe/cwe.h"
+#include <iostream>
+#include <cstring>
+
+void vulnerable_function(char *input) {
+    char buffer[10]; // 栈上分配10字节缓冲区
+    strcpy(buffer, input); // 无长度校验，输入超长则溢出
+    std::cout << "Input: " << buffer << std::endl;
+}

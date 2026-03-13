@@ -1,0 +1,222 @@
+{"tableViewUrl":"/axivion/projects/checker_cpp/issues?end=latest&kind=SV&start=0&state=changed&user=anybody","endVersion":{
+  "date": "2025-05-14T02:53:34.669542Z",
+  "index": 32,
+  "name": "2025-05-14 10:53:34 +08:00",
+  "millis": 1747191214669,
+  "issueCounts": {
+    "AV": {
+      "Total": 0,
+      "Added": 0,
+      "Removed": 0
+    },
+    "CL": {
+      "Total": 0,
+      "Added": 0,
+      "Removed": 0
+    },
+    "CY": {
+      "Total": 0,
+      "Added": 0,
+      "Removed": 0
+    },
+    "DE": {
+      "Total": 1,
+      "Added": 0,
+      "Removed": 0
+    },
+    "MV": {
+      "Total": 0,
+      "Added": 0,
+      "Removed": 0
+    },
+    "SV": {
+      "Total": 5,
+      "Added": 0,
+      "Removed": 0
+    }
+  },
+  "toolsVersion": {
+    "name": "7.9.4",
+    "number": "7.9.4.16514",
+    "buildDate": "2025-03-28"
+  }
+},"columns":[
+  {
+    "key": "id",
+    "header": "Id",
+    "canSort": true,
+    "canFilter": true,
+    "alignment": "right",
+    "type": "number",
+    "width": 50,
+    "showByDefault": true
+  },
+  {
+    "key": "state",
+    "header": "State",
+    "canSort": true,
+    "canFilter": false,
+    "alignment": "left",
+    "type": "state",
+    "typeOptions": [
+      {
+        "key": "added",
+        "displayName": "",
+        "displayColor": "#FF0000"
+      },
+      {
+        "key": "removed",
+        "displayName": "",
+        "displayColor": "#008000"
+      }
+    ],
+    "width": 60,
+    "showByDefault": true
+  },
+  {
+    "key": "errorNumber",
+    "header": "Error Number",
+    "canSort": true,
+    "canFilter": true,
+    "alignment": "left",
+    "type": "string",
+    "width": 180,
+    "showByDefault": true,
+    "linkKey": "errorLink"
+  },
+  {
+    "key": "message",
+    "header": "Message",
+    "canSort": true,
+    "canFilter": true,
+    "alignment": "left",
+    "type": "string",
+    "width": 250,
+    "showByDefault": true
+  },
+  {
+    "key": "entity",
+    "header": "Entity",
+    "canSort": true,
+    "canFilter": true,
+    "alignment": "left",
+    "type": "string",
+    "width": 180,
+    "showByDefault": true
+  },
+  {
+    "key": "path",
+    "header": "Path",
+    "canSort": true,
+    "canFilter": true,
+    "alignment": "left",
+    "type": "path",
+    "width": 150,
+    "showByDefault": true
+  },
+  {
+    "key": "line",
+    "header": "Line",
+    "canSort": true,
+    "canFilter": true,
+    "alignment": "right",
+    "type": "number",
+    "width": 50,
+    "showByDefault": true
+  },
+  {
+    "key": "provider",
+    "header": "Provider",
+    "canSort": true,
+    "canFilter": true,
+    "alignment": "left",
+    "type": "string",
+    "width": 120,
+    "showByDefault": true
+  },
+  {
+    "key": "severity",
+    "header": "Severity",
+    "canSort": true,
+    "canFilter": true,
+    "alignment": "left",
+    "type": "string",
+    "width": 120,
+    "showByDefault": true
+  },
+  {
+    "key": "owners",
+    "header": "Owners",
+    "canSort": false,
+    "canFilter": false,
+    "alignment": "left",
+    "type": "owners",
+    "width": 180,
+    "showByDefault": true
+  },
+  {
+    "key": "justification",
+    "header": "Justification",
+    "canSort": true,
+    "canFilter": true,
+    "alignment": "left",
+    "type": "string",
+    "width": 140,
+    "showByDefault": true
+  },
+  {
+    "key": "tags",
+    "header": "Tags",
+    "canSort": false,
+    "canFilter": true,
+    "alignment": "left",
+    "type": "tags",
+    "width": 180,
+    "showByDefault": true
+  },
+  {
+    "key": "comments",
+    "header": "Comments",
+    "canSort": false,
+    "canFilter": false,
+    "alignment": "left",
+    "type": "comments",
+    "width": 180,
+    "showByDefault": true
+  }
+],"rows":[{"id":23,"state":"added","errorNumber":"CWE-20","message":"The validity of values received from external sources shall be checked.","entity":"Argument argv for entry point main()","path":"src/main.cpp","line":14,"provider":"axivion","severity":"High","owners":[
+  {
+    "name": "nobody",
+    "displayName": "NOBODY",
+    "type": "VIRTUAL_USER",
+    "isPublic": false
+  }
+],"justification":"","tags":[],"comments":[],"errorLink":null},{"id":26,"state":"added","errorNumber":"CWE-252","message":"Return value of function discarded.","entity":"fclose()","path":"src/cwe/cwe-20.cpp","line":86,"provider":"axivion","severity":"Low","owners":[
+  {
+    "name": "nobody",
+    "displayName": "NOBODY",
+    "type": "VIRTUAL_USER",
+    "isPublic": false
+  }
+],"justification":"","tags":[],"comments":[],"errorLink":null},{"id":27,"state":"added","errorNumber":"CWE-477","message":"Do not use deprecated or obsolescent functions.","entity":"stdio.h:fopen()","path":"src/cwe/cwe-20.cpp","line":82,"provider":"axivion","severity":"Unspecified","owners":[
+  {
+    "name": "nobody",
+    "displayName": "NOBODY",
+    "type": "VIRTUAL_USER",
+    "isPublic": false
+  }
+],"justification":"","tags":[],"comments":[],"errorLink":null},{"id":28,"state":"added","errorNumber":"CWE-772","message":"Call allocates possibly leaking memory","entity":"fopen()","path":"src/cwe/cwe-20.cpp","line":82,"provider":"axivion","severity":"High","owners":[
+  {
+    "name": "nobody",
+    "displayName": "NOBODY",
+    "type": "VIRTUAL_USER",
+    "isPublic": false
+  }
+],"justification":"","tags":[],"comments":[],"errorLink":null},{"id":29,"state":"added","errorNumber":"CWE-775","message":"Call allocates possibly leaking memory","entity":"fopen()","path":"src/cwe/cwe-20.cpp","line":82,"provider":"axivion","severity":"Unspecified","owners":[
+  {
+    "name": "nobody",
+    "displayName": "NOBODY",
+    "type": "VIRTUAL_USER",
+    "isPublic": false
+  }
+],"justification":"","tags":[],"comments":[],"errorLink":null}]}
